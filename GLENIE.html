@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:linear-gradient(to right,#d7f3ff,#e8f7ff);
+    padding:30px;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:50px;
+}
+
+.intro h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.intro p{
+    font-size:24px;
+    color:#555;
+}
+
+/* Profile Picture */
+.profile-pic img{
+    width:160px;
+    height:160px;
+    border-radius:50%;
+    object-fit:cover;
+    border:4px solid #ddd;
+}
+
+/* About Section */
+.about{
+    display:flex;
+    align-items:center;
+    gap:20px;
+    margin-bottom:50px;
+}
+
+.about-pic img{
+    width:150px;
+    height:150px;
+    border-radius:15px;
+    object-fit:cover;
+}
+
+.about-text h2{
+    margin-bottom:15px;
+    font-size:35px;
+}
+
+.about-text p{
+    font-size:18px;
+    line-height:1.8;
+}
+
+/* Hobbies */
+.hobbies{
+    margin-bottom:50px;
+}
+
+.hobbies h2{
+    font-size:35px;
+    margin-bottom:10px;
+}
+
+.hobbies ul{
+    list-style:none;
+}
+
+.hobbies li{
+    font-size:20px;
+    margin-bottom:5px;
+}
+
+/* Contact */
+.contact{
+    text-align:center;
+}
+
+.contact h2{
+    margin-bottom:25px;
+    font-size:35px;
+}
+
+.contact form{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+.contact input{
+    padding:10px;
+    width:180px;
+}
+
+.contact textarea{
+    width:200px;
+    height:80px;
+    padding:10px;
+}
+
+.contact button{
+    padding:10px 20px;
+    cursor:pointer;
+}
+
+/* Responsive */
+@media(max-width:768px){
+
+    .header{
+        flex-direction:column-reverse;
+        text-align:center;
+        gap:20px;
+    }
+
+    .about{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    .intro h1{
+        font-size:35px;
+    }
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="intro">
+            <h1>Hello I'm Glennie Lyn</h1>
+            <p>BSIT 1-C Student</p>
+        </div>
+
+        <div class="profile-pic">
+            <img src="c:\Users\Czarina Diane Sahay\Downloads\logo.jfif" alt="Profile Picture">
+        </div>
+    </div>
+
+    <div class="about">
+        <div class="about-pic">
+            <img src="https://scontent.fdvo8-1.fna.fbcdn.net/v/t39.30808-6/660523569_122204432750515217_3151129169282206686_n.jpg?stp=dst-jpg_tt6&cstp=mx2033x2048&ctp=s2033x2048&_nc_cat=101&ccb=1-7&_nc_sid=a5f93a&_nc_eui2=AeEFbbZfl6-6q2tPLZHYNwoaOCYr0dShVQw4JivR1KFVDGibw8baq7FxCuta8MqUHUbWqqkvCa8e8iV0cbSXwLZo&_nc_ohc=FX_WFZNqClsQ7kNvwHK9eT4&_nc_oc=AdrlDh8ya5FqigOtzWNOzueCOftUTmEenEOS64xMThAyUxGHxjgL2Wh0axRZbpJESik&_nc_zt=23&_nc_ht=scontent.fdvo8-1.fna&_nc_gid=2AeMr99F_a2j0tQ4KPCZyQ&_nc_ss=7a2a8&oh=00_Af-spoHWArZWKelKGqOpPqMy5zVx8b6CSR4e9O-h_luLnQ&oe=6A2CA387" alt="About Picture">
+        </div>
+
+        <div class="about-text">
+            <h2>About Me</h2>
+            <p>
+                Hi! I am Glennie Lyn. I am an IT student who loves learning
+                about technology, web design, and programming. I enjoy creating
+                websites and exploring new ideas in Information Technology.
+            </p>
+        </div>
+    </div>
+
+    <div class="hobbies">
+        <h2>My Hobbies</h2>
+
+        <ul>
+            <b> <li>Gaming</li>
+            <li>listening music</li>
+            <li>Watching Movies</li>
+        </b>
+           
+        </ul>
+    </div>
+
+    <div class="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text" placeholder="Name">
+            <input type="text" placeholder="Address">
+            <input type="email" placeholder="Email">
+            <input type="text" placeholder="Phone">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
